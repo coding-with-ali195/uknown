@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wadero | Hassan Ali Soomro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* Space Background */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(white 1px, transparent 1px),
+radial-gradient(white 1px, transparent 1px);
+background-size:70px 70px;
+opacity:.15;
+z-index:-2;
+}
+
+/* Animated Neural Network */
+.neural-bg{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+background:
+radial-gradient(circle at 20% 30%, #00e5ff22, transparent 300px),
+radial-gradient(circle at 80% 70%, #00e5ff22, transparent 300px),
+radial-gradient(circle at 50% 50%, #ffffff10, transparent 400px);
+animation:pulse 6s infinite alternate;
+}
+
+@keyframes pulse{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+/* Header */
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:4rem;
+font-weight:700;
+color:#00e5ff;
+text-shadow:0 0 25px #00e5ff;
+}
+
+header p{
+font-size:1.3rem;
+margin-top:15px;
+color:#ddd;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* Profile Card */
+
+.profile{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+padding:100px 0;
+flex-wrap:wrap;
+}
+
+.profile img{
+width:450px;
+max-width:100%;
+border-radius:25px;
+border:3px solid #00e5ff;
+box-shadow:0 0 40px rgba(0,229,255,.4);
+}
+
+.info{
+max-width:550px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.info h2{
+font-size:3rem;
+color:#00e5ff;
+margin-bottom:20px;
+}
+
+.info p{
+line-height:1.8;
+color:#ddd;
+font-size:1.05rem;
+}
+
+/* Skills */
+
+.skills{
+padding:80px 0;
+text-align:center;
+}
+
+.skills h2{
+font-size:2.8rem;
+color:#00e5ff;
+margin-bottom:40px;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.skill{
+background:rgba(255,255,255,.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00e5ff55;
+}
+
+.skill h3{
+color:#00e5ff;
+}
+
+/* About */
+
+.about{
+padding:80px 0;
+text-align:center;
+}
+
+.about h2{
+font-size:2.8rem;
+margin-bottom:30px;
+color:#00e5ff;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+line-height:1.9;
+font-size:1.1rem;
+color:#ddd;
+}
+
+/* Footer */
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.1);
+margin-top:50px;
+}
+
+footer p{
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2.7rem;
+}
+
+.info h2{
+font-size:2rem;
+}
+
+.profile{
+padding:50px 0;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="neural-bg"></div>
+
+<header>
+<h1>Welcome To Wadero</h1>
+<p>AI • Data Science • Machine Learning • Future Innovation</p>
+</header>
+
+<div class="container">
+
+<section class="profile">
+
+<img src="your-image.jpg" alt="Hassan Ali Soomro">
+
+<div class="info">
+<h2>Hassan Ali Soomro</h2>
+
+<p>
+<b>Age:</b> 17 Years Old
+<br><br>
+
+Hassan Ali Soomro is an ambitious Data Science and Artificial Intelligence enthusiast with a strong passion for solving real-world problems through technology. Focused on machine learning, neural networks, deep learning, and intelligent systems, he continuously explores innovative approaches to create impactful AI-driven solutions.
+
+With expertise in Python, data analysis, predictive modeling, and AI automation, Hassan aims to contribute to the next generation of intelligent technologies while building projects that combine creativity, research, and modern engineering principles.
+</p>
+
+</div>
+
+</section>
+
+<section class="skills">
+
+<h2>Core Expertise</h2>
+
+<div class="skill-grid">
+
+<div class="skill">
+<h3>Artificial Intelligence</h3>
+<p>Building intelligent systems and smart solutions.</p>
+</div>
+
+<div class="skill">
+<h3>Machine Learning</h3>
+<p>Predictive analytics and model development.</p>
+</div>
+
+<div class="skill">
+<h3>Data Science</h3>
+<p>Data visualization, insights, and automation.</p>
+</div>
+
+<div class="skill">
+<h3>Neural Networks</h3>
+<p>Deep learning architectures and AI research.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About Wadero</h2>
+
+<p>
+Wadero represents innovation, intelligence, and future-focused technology. The vision behind Wadero is to bridge human creativity with Artificial Intelligence, empowering solutions that transform ideas into reality. Through advanced analytics, machine learning, and neural computing, Wadero aims to become a symbol of next-generation digital excellence.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+<p>© 2025 Wadero | Designed for Hassan Ali Soomro</p>
+</footer>
+
+</body>
+</html>
